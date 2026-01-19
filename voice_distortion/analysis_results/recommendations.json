@@ -1,0 +1,22 @@
+{
+  "sample_rate": 16000,
+  "recommended_min_consecutive": 16,
+  "current_min_consecutive": 3,
+  "min_consecutive_time_ms": 0.1875,
+  "recommended_clip_threshold": 0.999,
+  "recommended_distortion_percent_threshold": 0.1,
+  "peak_amplitude_stats": {
+    "mean": 0.732245922088623,
+    "median": 0.8986053466796875,
+    "max": 1.0,
+    "p95": 1.0,
+    "p99": 1.0
+  },
+  "clipped_percent_stats": {
+    "mean": 0.0002621357045760169,
+    "median": 0.0,
+    "max": 0.026723677177979688,
+    "p95": 0.0,
+    "p99": 0.00512773747568523
+  }
+}
