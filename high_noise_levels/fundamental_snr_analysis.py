@@ -1,3 +1,10 @@
+"""
+Fundamental SNR Analysis Script
+Author: Noel Regis
+GitHub: @noelregis718
+Email: noel.regis04@gmail.com
+"""
+
 import numpy as np
 import matplotlib.pyplot as plt
 import soundfile as sf

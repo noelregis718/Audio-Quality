@@ -1,3 +1,10 @@
+"""
+Multi-Speaker Detection Script
+Author: Noel Regis
+GitHub: @noelregis718
+Email: noel.regis04@gmail.com
+"""
+
 import csv
 import os
 import random

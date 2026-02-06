@@ -1,3 +1,10 @@
+"""
+Audio Duration Analysis Script
+Author: Noel Regis
+GitHub: @noelregis718
+Email: noel.regis04@gmail.com
+"""
+
 import soundfile as sf
 import os
 import matplotlib.pyplot as plt

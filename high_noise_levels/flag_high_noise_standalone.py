@@ -1,6 +1,10 @@
 """
 Standalone script to flag high noise files based on SNR analysis results.
 Uses the results from fundamental_snr_analysis.py
+
+Author: Noel Regis
+GitHub: @noelregis718
+Email: noel.regis04@gmail.com
 """
 import csv
 import numpy as np

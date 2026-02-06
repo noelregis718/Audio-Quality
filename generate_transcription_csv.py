@@ -1,3 +1,10 @@
+"""
+Audio Transcription and Language Detection Script
+Author: Noel Regis
+GitHub: @noelregis718
+Email: noel.regis04@gmail.com
+"""
+
 import whisper
 import soundfile as sf
 import csv

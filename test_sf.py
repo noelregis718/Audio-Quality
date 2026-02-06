@@ -1,3 +1,10 @@
+"""
+Soundfile Test Script
+Author: Noel Regis
+GitHub: @noelregis718
+Email: noel.regis04@gmail.com
+"""
+
 import soundfile as sf
 
 audio_path = "./sample_000.wav"

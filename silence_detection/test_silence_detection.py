@@ -1,3 +1,10 @@
+"""
+Silence Detection Testing Script
+Author: Noel Regis
+GitHub: @noelregis718
+Email: noel.regis04@gmail.com
+"""
+
 import numpy as np
 import soundfile as sf
 import csv

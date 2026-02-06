@@ -1,5 +1,9 @@
 # Audio Quality Verification Pipeline
 
+**Author:** Noel Regis  
+**GitHub:** [@noelregis718](https://github.com/noelregis718)  
+**Email:** noel.regis04@gmail.com
+
 Automated pipeline for detecting quality issues in audio datasets using multiple detection modules.
 
 ## Approach

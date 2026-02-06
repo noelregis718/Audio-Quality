@@ -5,6 +5,10 @@ This script reads the SNR analysis results and generates flagged output.
 Uses both SNR and signal level to distinguish:
 - Low SNR + low signal = quiet file (don't flag)
 - Low SNR + reasonable signal = genuinely noisy (flag)
+
+Author: Noel Regis
+GitHub: @noelregis718
+Email: noel.regis04@gmail.com
 """
 import csv
 import numpy as np

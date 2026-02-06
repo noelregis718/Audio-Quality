@@ -1,5 +1,9 @@
 """
 Simple script to run high noise flagging using the SNR analysis results.
+
+Author: Noel Regis
+GitHub: @noelregis718
+Email: noel.regis04@gmail.com
 """
 from flag_high_noise import batch_flag_noise
 
